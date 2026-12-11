@@ -2,11 +2,31 @@
   "spec": "openpharm.sync.manifest.v1",
   "channel": "holidays",
   "keyId": "operator-2026-07",
-  "latest": "2026.r1",
-  "minSupported": "2026.r1",
-  "published": "2026-05-15T10:29:43+09:00",
-  "signature": "ed25519:12VPCc4+sE2a57Ew+iXzFH8aXiU3QwiS2Ri8wSxXpkXSw53pAj/c6kJqR05XXaHbpwt3kJh1UWpWr6m7cMulAg==",
+  "latest": "2027.r1",
+  "minSupported": "2027.r1",
+  "published": "2026-12-11T19:36:11+09:00",
+  "signature": "ed25519:cQCjd6xv4PvfKbRgWaOGowmyL1DpdwagVUJOG1KsGDgt9+23bNuJiO6NaevwCk0OP5LaUUqusyyUnrl/dGoGBA==",
   "snapshots": [
+    {
+      "version": "2027.r1",
+      "effectiveFrom": "2027-01-01",
+      "publishedAt": "2026-12-11T19:36:11+09:00",
+      "size": 808,
+      "hash": "sha256:818f867dabbed6c92d8a352e9a90632f39ceea7259dd037e50a5db32d6538fca",
+      "url": "snapshots/2027.r1.jsonl.zst",
+      "prevVersion": "2026.r2",
+      "prevHash": "sha256:ce74df5f377b1e456f80f5562edc0b43b1d27dbe64827da2d3a1facffe263d83"
+    },
+    {
+      "version": "2026.r2",
+      "effectiveFrom": "2026-01-01",
+      "publishedAt": "2026-12-11T19:36:11+09:00",
+      "size": 592,
+      "hash": "sha256:ce74df5f377b1e456f80f5562edc0b43b1d27dbe64827da2d3a1facffe263d83",
+      "url": "snapshots/2026.r2.jsonl.zst",
+      "prevVersion": "2026.r1",
+      "prevHash": "sha256:b6819cfb0a46fd4a272402d8be690123a4fb27126690189040784cc474a45224"
+    },
     {
       "version": "2026.r1",
       "effectiveFrom": "2026-01-01",
@@ -18,5 +38,22 @@
       "prevHash": null
     }
   ],
-  "deltas": []
+  "deltas": [
+    {
+      "fromVersion": "2026.r1",
+      "toVersion": "2026.r2",
+      "size": 701,
+      "hash": "sha256:5d08624419d20bc43088585c3782afe755978bece90cc6caa22b4a6940bbbc28",
+      "url": "deltas/2026.r1__2026.r2.jsonl.zst",
+      "operationCount": 22
+    },
+    {
+      "fromVersion": "2026.r2",
+      "toVersion": "2027.r1",
+      "size": 694,
+      "hash": "sha256:1a8106185517d9c8cdc2edce57d7190bab4ac57cf83da1e378de2e9e693b2d2e",
+      "url": "deltas/2026.r2__2027.r1.jsonl.zst",
+      "operationCount": 24
+    }
+  ]
 }
