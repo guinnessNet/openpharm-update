@@ -2,11 +2,31 @@
   "spec": "openpharm.sync.manifest.v1",
   "channel": "drug_prices",
   "keyId": "operator-2026-07",
-  "latest": "2026-10-01.r1",
-  "minSupported": "2026-10-01.r1",
-  "published": "2026-10-18T16:13:05+09:00",
-  "signature": "ed25519:wP3XHtoJvM9mWhw+l2jVvHz5IPjES2xBzStCR/CoIMNujeE4ZqNV8qXII20EA5AJTAfFf7XkEQhR0ASGlrehAg==",
+  "latest": "2026-12-01.r1",
+  "minSupported": "2026-12-01.r1",
+  "published": "2026-12-11T19:27:39+09:00",
+  "signature": "ed25519:8Cied+5o0/P1MfuotYlfe1ky2oa1bLUFoaWI6nGXLfokF3IN5eZOo4GbJMITwVYN1qsEU3p2BxUb6ioV8HKoDw==",
   "snapshots": [
+    {
+      "version": "2026-12-01.r1",
+      "effectiveFrom": "2026-12-01",
+      "publishedAt": "2026-12-11T19:27:39+09:00",
+      "size": 353188,
+      "hash": "sha256:acf1fdafd26078227c50e8c9dd160bf7dd00125eef4e296affcc6bfda01e37f5",
+      "url": "snapshots/2026-12-01.r1.jsonl.zst",
+      "prevVersion": "2026-11-01.r1",
+      "prevHash": "sha256:cdfbaefc46c5af997a8b13456257ec744a3d2e7cadaacaac0f60c091248036bd"
+    },
+    {
+      "version": "2026-11-01.r1",
+      "effectiveFrom": "2026-11-01",
+      "publishedAt": "2026-12-11T19:27:37+09:00",
+      "size": 352622,
+      "hash": "sha256:cdfbaefc46c5af997a8b13456257ec744a3d2e7cadaacaac0f60c091248036bd",
+      "url": "snapshots/2026-11-01.r1.jsonl.zst",
+      "prevVersion": "2026-10-01.r1",
+      "prevHash": "sha256:1750f5e96e83b03285e1dfbd42fec35eff3350866b6e3fb85b2a7f80b76184c9"
+    },
     {
       "version": "2026-10-01.r1",
       "effectiveFrom": "2026-10-01",
@@ -578,6 +598,22 @@
       "hash": "sha256:f87b6d85c94b46b679d89b9c36971d5cfa1eaa60461916ce0540233115ef5163",
       "url": "deltas/2026-09-01.r1__2026-10-01.r1.jsonl.zst",
       "operationCount": 44019
+    },
+    {
+      "fromVersion": "2026-10-01.r1",
+      "toVersion": "2026-11-01.r1",
+      "size": 533477,
+      "hash": "sha256:84afe12dde0f05ddff55e4b0f2ae845fb0d84dc678e37d460600411d31d071cb",
+      "url": "deltas/2026-10-01.r1__2026-11-01.r1.jsonl.zst",
+      "operationCount": 43472
+    },
+    {
+      "fromVersion": "2026-11-01.r1",
+      "toVersion": "2026-12-01.r1",
+      "size": 531027,
+      "hash": "sha256:1d21374df90f0fef8238d84f9825ce05eac72dfa8161d29015bd44ae5034dab9",
+      "url": "deltas/2026-11-01.r1__2026-12-01.r1.jsonl.zst",
+      "operationCount": 42961
     }
   ]
 }
